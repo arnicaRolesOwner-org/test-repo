@@ -1,1 +1,1 @@
-const secret = SUPER_SECRET_SECRET
+const SUPER_SECRET_SECRET = 'meow'
