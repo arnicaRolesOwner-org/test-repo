@@ -1,0 +1,1 @@
+const secret = SUPER_SECRET_SECRET
